@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Car-Buying Reality Check: recalls, complaints, crash tests and mpg for used cars</title>
+  <meta name="description" content="What the government already knows about a used car: NHTSA recalls, owner complaints and crash-test stars, plus EPA fuel economy, for popular 2015-2023 models. Free, no sign-up.">
+  <meta name="theme-color" content="#16181a">
+  <meta name="cbrc-base" content="./">
+  <meta name="cbrc-analytics" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="analytics.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <a class="brand" href="./">Car-Buying <span>Reality Check</span></a>
+    <span class="mast-meta" id="meta">Loading federal records…</span>
+    <nav><a href="#all">All cars</a><a href="models/">Models</a><a href="#recent">Recent recalls</a><a href="about/">About the data</a></nav>
+  </header>
+
+  <section class="lookup" aria-labelledby="ask">
+    <h1 id="ask">What does the government already know about the used car you're looking at?</h1>
+    <p class="lede">Recalls, owner complaints and crash-test stars from NHTSA, and fuel economy from the EPA, on one page.
+      Every number is a count or a rating from those agencies. Nothing here is a made-up score.</p>
+    <form id="find" class="find" autocomplete="off">
+      <label for="q" class="vh">Year, make and model, or a 17-character VIN</label>
+      <input id="q" type="search" list="cars" placeholder="2017 CR-V or a VIN" enterkeyhint="go" spellcheck="false">
+      <datalist id="cars"></datalist>
+      <button type="submit">Look up</button>
+    </form>
+    <p class="find-msg" id="find-msg" aria-live="polite"></p>
+    <div class="pickers">
+      <label>Make <select id="make"></select></label>
+      <label>Model <select id="model"></select></label>
+      <label>Year <select id="year"></select></label>
+    </div>
+  </section>
+
+  <main>
+    <article id="car" aria-live="polite"></article>
+
+    <section id="compare-wrap" class="block" hidden>
+      <header class="block-head"><h2>Side by side</h2><button id="compare-clear" type="button" class="textbtn">Clear</button></header>
+      <div class="scroll"><table id="compare" class="grid"></table></div>
+    </section>
+
+    <section id="recent" class="block">
+      <header class="block-head"><h2>Recent recalls</h2><span class="sub" id="recent-sub"></span></header>
+      <div id="recent-list" class="recent"></div>
+    </section>
+
+    <section id="all" class="block">
+      <header class="block-head"><h2>Every car in this build</h2><span class="sub" id="all-sub"></span></header>
+      <div class="filters">
+        <label>Make <select id="f-make"><option value="">All makes</option></select></label>
+        <label>Type <select id="f-type">
+          <option value="">All types</option><option value="car">Cars</option><option value="suv">SUVs and crossovers</option>
+          <option value="truck">Pickup trucks</option><option value="van">Minivans</option><option value="ev">Electric</option></select></label>
+        <label>Model years <select id="f-years"><option value="">All years</option><option value="2015-2017">2015 to 2017</option>
+          <option value="2018-2020">2018 to 2020</option><option value="2021-2023">2021 to 2023</option></select></label>
+      </div>
+      <p class="note">Tap a column to sort. Complaint counts are raw totals of owner reports, not adjusted for how many of each car were sold,
+        so popular models collect more. "First 3 years" counts complaints filed by the end of the second year after the model year,
+        which lets older and newer model years be compared fairly.</p>
+      <div class="scroll"><table id="all-table" class="grid sortable"></table></div>
+      <p class="note"><a id="csv" href="data/cars.csv" download>Download this table as CSV</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><b>Sources.</b> <a href="https://www.nhtsa.gov/nhtsa-datasets-and-apis">NHTSA recalls, complaints and 5-Star Safety Ratings</a>,
+      <a href="https://vpic.nhtsa.dot.gov/api/">NHTSA vPIC</a> (VIN decoding) and
+      <a href="https://www.fueleconomy.gov/feg/download.shtml">EPA FuelEconomy.gov</a>. Rebuilt every week.</p>
+    <p>Complaints are unverified reports from owners. A recall listed here may already be fixed on a given car:
+      always check the exact VIN at <a href="https://www.nhtsa.gov/recalls">nhtsa.gov/recalls</a> before you buy.
+      Not affiliated with NHTSA, the EPA or any automaker.</p>
+    <p><a href="about/">How this is built</a> · <a href="https://github.com/MattStephens-collab/car-buying-reality-check">Source code</a></p>
+  </footer>
+
+  <div id="tray" class="tray" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

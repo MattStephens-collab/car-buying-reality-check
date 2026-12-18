@@ -1,0 +1,54 @@
+{
+ "Count": 3,
+ "Message": "Results returned successfully",
+ "results": [
+  {
+   "Manufacturer": "Honda (American Honda Motor Co.)",
+   "NHTSACampaignNumber": "18V663000",
+   "parkIt": false,
+   "parkOutSide": false,
+   "overTheAirUpdate": false,
+   "ReportReceivedDate": "27/09/2018",
+   "Component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+   "Summary": "Honda (American Honda Motor Co.) is recalling certain 2017-2018 Honda Civic and CR-V vehicles.  The magnet that controls the\r\ntorque sensor output signal for the electronic power steering system may not be properly secured, allowing the magnet to become dislodged.  During a full lock turn, the dislodged magnet may cause steering assist to be applied in the opposite direction.",
+   "Consequence": "The unintended steering input reduces vehicle maneuverability and increases the risk of a crash.",
+   "Remedy": "Honda will notify owners, and dealers will replace the steering gearbox assembly, free of charge.  The recall began November 9, 2018.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are C2N, P2O.",
+   "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.safercar.gov.",
+   "ModelYear": "2017",
+   "Make": "HONDA",
+   "Model": "CR-V"
+  },
+  {
+   "Manufacturer": "Honda (American Honda Motor Co.)",
+   "NHTSACampaignNumber": "17V442000",
+   "parkIt": false,
+   "parkOutSide": false,
+   "overTheAirUpdate": false,
+   "ReportReceivedDate": "13/07/2017",
+   "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+   "Summary": "Honda (American Honda Motor Co.) is recalling certain 2017 Honda CR-V 2WD and AWD vehicles.  The affected vehicles have a fuel supply pipe that may have been improperly manufactured, possibly resulting in the pipe disconnecting and leaking while driving.",
+   "Consequence": "If the pipe disconnects, the engine will stall, increasing the risk of a crash.  Additionally, the disconnected pipe may leak fuel, which, in the presence of an ignition source, can increase the risk of a fire.",
+   "Remedy": "Honda will notify owners, and dealers will replace the fuel supply pipe, free of charge.  The recall began August 31, 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is KH1.",
+   "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY\r\n1-800-424-9153), or go to www.safercar.gov.",
+   "ModelYear": "2017",
+   "Make": "HONDA",
+   "Model": "CR-V"
+  },
+  {
+   "Manufacturer": "Honda (American Honda Motor Co.)",
+   "NHTSACampaignNumber": "17V256000",
+   "parkIt": false,
+   "parkOutSide": false,
+   "overTheAirUpdate": false,
+   "ReportReceivedDate": "18/04/2017",
+   "Component": "EQUIPMENT:OTHER:LABELS",
+   "Summary": "Honda (American Honda Motor Co.) is recalling certain 2017 CR-V and Acura RDX vehicles.  The Certification Labels on the affected vehicles were printed with ink that may be inadvertently wiped away with an alcohol solvent.  As such, these vehicles fail to comply with the requirements of 49 CFR Part 567, \"Certification.\"",
+   "Consequence": "If the label information can be wiped away, the operator may not be able to refer to the information, possibly resulting in the vehicle being overloaded, which can increase the risk of a crash.",
+   "Remedy": "Honda and Acura will notify owners, and dealers will replace the Certification Label, free of charge.  The recall began June 2017.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are KF3 (CR-V)and KF4 (RDX).",
+   "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.safercar.gov.",
+   "ModelYear": "2017",
+   "Make": "HONDA",
+   "Model": "CR-V"
+  }
+ ]
+}

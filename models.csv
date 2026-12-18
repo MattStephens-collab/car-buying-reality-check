@@ -1,0 +1,429 @@
+year,make,model,type
+2015,Chevrolet,Equinox,suv
+2016,Chevrolet,Equinox,suv
+2017,Chevrolet,Equinox,suv
+2018,Chevrolet,Equinox,suv
+2019,Chevrolet,Equinox,suv
+2020,Chevrolet,Equinox,suv
+2021,Chevrolet,Equinox,suv
+2022,Chevrolet,Equinox,suv
+2023,Chevrolet,Equinox,suv
+2015,Chevrolet,Malibu,car
+2016,Chevrolet,Malibu,car
+2017,Chevrolet,Malibu,car
+2018,Chevrolet,Malibu,car
+2019,Chevrolet,Malibu,car
+2020,Chevrolet,Malibu,car
+2021,Chevrolet,Malibu,car
+2022,Chevrolet,Malibu,car
+2023,Chevrolet,Malibu,car
+2015,Chevrolet,Silverado 1500,truck
+2016,Chevrolet,Silverado 1500,truck
+2017,Chevrolet,Silverado 1500,truck
+2018,Chevrolet,Silverado 1500,truck
+2019,Chevrolet,Silverado 1500,truck
+2020,Chevrolet,Silverado 1500,truck
+2021,Chevrolet,Silverado 1500,truck
+2022,Chevrolet,Silverado 1500,truck
+2023,Chevrolet,Silverado 1500,truck
+2015,Chevrolet,Tahoe,suv
+2016,Chevrolet,Tahoe,suv
+2017,Chevrolet,Tahoe,suv
+2018,Chevrolet,Tahoe,suv
+2019,Chevrolet,Tahoe,suv
+2020,Chevrolet,Tahoe,suv
+2021,Chevrolet,Tahoe,suv
+2022,Chevrolet,Tahoe,suv
+2023,Chevrolet,Tahoe,suv
+2015,Chevrolet,Traverse,suv
+2016,Chevrolet,Traverse,suv
+2017,Chevrolet,Traverse,suv
+2018,Chevrolet,Traverse,suv
+2019,Chevrolet,Traverse,suv
+2020,Chevrolet,Traverse,suv
+2021,Chevrolet,Traverse,suv
+2022,Chevrolet,Traverse,suv
+2023,Chevrolet,Traverse,suv
+2015,Ford,Edge,suv
+2016,Ford,Edge,suv
+2017,Ford,Edge,suv
+2018,Ford,Edge,suv
+2019,Ford,Edge,suv
+2020,Ford,Edge,suv
+2021,Ford,Edge,suv
+2022,Ford,Edge,suv
+2023,Ford,Edge,suv
+2015,Ford,Escape,suv
+2016,Ford,Escape,suv
+2017,Ford,Escape,suv
+2018,Ford,Escape,suv
+2019,Ford,Escape,suv
+2020,Ford,Escape,suv
+2021,Ford,Escape,suv
+2022,Ford,Escape,suv
+2023,Ford,Escape,suv
+2015,Ford,Explorer,suv
+2016,Ford,Explorer,suv
+2017,Ford,Explorer,suv
+2018,Ford,Explorer,suv
+2019,Ford,Explorer,suv
+2020,Ford,Explorer,suv
+2021,Ford,Explorer,suv
+2022,Ford,Explorer,suv
+2023,Ford,Explorer,suv
+2015,Ford,F-150,truck
+2016,Ford,F-150,truck
+2017,Ford,F-150,truck
+2018,Ford,F-150,truck
+2019,Ford,F-150,truck
+2020,Ford,F-150,truck
+2021,Ford,F-150,truck
+2022,Ford,F-150,truck
+2023,Ford,F-150,truck
+2015,Ford,Fusion,car
+2016,Ford,Fusion,car
+2017,Ford,Fusion,car
+2018,Ford,Fusion,car
+2019,Ford,Fusion,car
+2020,Ford,Fusion,car
+2015,Ford,Mustang,car
+2016,Ford,Mustang,car
+2017,Ford,Mustang,car
+2018,Ford,Mustang,car
+2019,Ford,Mustang,car
+2020,Ford,Mustang,car
+2021,Ford,Mustang,car
+2022,Ford,Mustang,car
+2023,Ford,Mustang,car
+2015,GMC,Sierra 1500,truck
+2016,GMC,Sierra 1500,truck
+2017,GMC,Sierra 1500,truck
+2018,GMC,Sierra 1500,truck
+2019,GMC,Sierra 1500,truck
+2020,GMC,Sierra 1500,truck
+2021,GMC,Sierra 1500,truck
+2022,GMC,Sierra 1500,truck
+2023,GMC,Sierra 1500,truck
+2015,Honda,Accord,car
+2016,Honda,Accord,car
+2017,Honda,Accord,car
+2018,Honda,Accord,car
+2019,Honda,Accord,car
+2020,Honda,Accord,car
+2021,Honda,Accord,car
+2022,Honda,Accord,car
+2023,Honda,Accord,car
+2015,Honda,CR-V,suv
+2016,Honda,CR-V,suv
+2017,Honda,CR-V,suv
+2018,Honda,CR-V,suv
+2019,Honda,CR-V,suv
+2020,Honda,CR-V,suv
+2021,Honda,CR-V,suv
+2022,Honda,CR-V,suv
+2023,Honda,CR-V,suv
+2015,Honda,Civic,car
+2016,Honda,Civic,car
+2017,Honda,Civic,car
+2018,Honda,Civic,car
+2019,Honda,Civic,car
+2020,Honda,Civic,car
+2021,Honda,Civic,car
+2022,Honda,Civic,car
+2023,Honda,Civic,car
+2016,Honda,HR-V,suv
+2017,Honda,HR-V,suv
+2018,Honda,HR-V,suv
+2019,Honda,HR-V,suv
+2020,Honda,HR-V,suv
+2021,Honda,HR-V,suv
+2022,Honda,HR-V,suv
+2023,Honda,HR-V,suv
+2015,Honda,Odyssey,van
+2016,Honda,Odyssey,van
+2017,Honda,Odyssey,van
+2018,Honda,Odyssey,van
+2019,Honda,Odyssey,van
+2020,Honda,Odyssey,van
+2021,Honda,Odyssey,van
+2022,Honda,Odyssey,van
+2023,Honda,Odyssey,van
+2015,Honda,Pilot,suv
+2016,Honda,Pilot,suv
+2017,Honda,Pilot,suv
+2018,Honda,Pilot,suv
+2019,Honda,Pilot,suv
+2020,Honda,Pilot,suv
+2021,Honda,Pilot,suv
+2022,Honda,Pilot,suv
+2023,Honda,Pilot,suv
+2015,Hyundai,Elantra,car
+2016,Hyundai,Elantra,car
+2017,Hyundai,Elantra,car
+2018,Hyundai,Elantra,car
+2019,Hyundai,Elantra,car
+2020,Hyundai,Elantra,car
+2021,Hyundai,Elantra,car
+2022,Hyundai,Elantra,car
+2023,Hyundai,Elantra,car
+2015,Hyundai,Santa Fe,suv
+2016,Hyundai,Santa Fe,suv
+2017,Hyundai,Santa Fe,suv
+2018,Hyundai,Santa Fe,suv
+2019,Hyundai,Santa Fe,suv
+2020,Hyundai,Santa Fe,suv
+2021,Hyundai,Santa Fe,suv
+2022,Hyundai,Santa Fe,suv
+2023,Hyundai,Santa Fe,suv
+2015,Hyundai,Sonata,car
+2016,Hyundai,Sonata,car
+2017,Hyundai,Sonata,car
+2018,Hyundai,Sonata,car
+2019,Hyundai,Sonata,car
+2020,Hyundai,Sonata,car
+2021,Hyundai,Sonata,car
+2022,Hyundai,Sonata,car
+2023,Hyundai,Sonata,car
+2015,Hyundai,Tucson,suv
+2016,Hyundai,Tucson,suv
+2017,Hyundai,Tucson,suv
+2018,Hyundai,Tucson,suv
+2019,Hyundai,Tucson,suv
+2020,Hyundai,Tucson,suv
+2021,Hyundai,Tucson,suv
+2022,Hyundai,Tucson,suv
+2023,Hyundai,Tucson,suv
+2015,Jeep,Cherokee,suv
+2016,Jeep,Cherokee,suv
+2017,Jeep,Cherokee,suv
+2018,Jeep,Cherokee,suv
+2019,Jeep,Cherokee,suv
+2020,Jeep,Cherokee,suv
+2021,Jeep,Cherokee,suv
+2022,Jeep,Cherokee,suv
+2023,Jeep,Cherokee,suv
+2015,Jeep,Grand Cherokee,suv
+2016,Jeep,Grand Cherokee,suv
+2017,Jeep,Grand Cherokee,suv
+2018,Jeep,Grand Cherokee,suv
+2019,Jeep,Grand Cherokee,suv
+2020,Jeep,Grand Cherokee,suv
+2021,Jeep,Grand Cherokee,suv
+2022,Jeep,Grand Cherokee,suv
+2023,Jeep,Grand Cherokee,suv
+2015,Jeep,Wrangler,suv
+2016,Jeep,Wrangler,suv
+2017,Jeep,Wrangler,suv
+2018,Jeep,Wrangler,suv
+2019,Jeep,Wrangler,suv
+2020,Jeep,Wrangler,suv
+2021,Jeep,Wrangler,suv
+2022,Jeep,Wrangler,suv
+2023,Jeep,Wrangler,suv
+2015,Kia,Forte,car
+2016,Kia,Forte,car
+2017,Kia,Forte,car
+2018,Kia,Forte,car
+2019,Kia,Forte,car
+2020,Kia,Forte,car
+2021,Kia,Forte,car
+2022,Kia,Forte,car
+2023,Kia,Forte,car
+2015,Kia,Sorento,suv
+2016,Kia,Sorento,suv
+2017,Kia,Sorento,suv
+2018,Kia,Sorento,suv
+2019,Kia,Sorento,suv
+2020,Kia,Sorento,suv
+2021,Kia,Sorento,suv
+2022,Kia,Sorento,suv
+2023,Kia,Sorento,suv
+2015,Kia,Soul,suv
+2016,Kia,Soul,suv
+2017,Kia,Soul,suv
+2018,Kia,Soul,suv
+2019,Kia,Soul,suv
+2020,Kia,Soul,suv
+2021,Kia,Soul,suv
+2022,Kia,Soul,suv
+2023,Kia,Soul,suv
+2015,Kia,Sportage,suv
+2016,Kia,Sportage,suv
+2017,Kia,Sportage,suv
+2018,Kia,Sportage,suv
+2019,Kia,Sportage,suv
+2020,Kia,Sportage,suv
+2021,Kia,Sportage,suv
+2022,Kia,Sportage,suv
+2023,Kia,Sportage,suv
+2015,Mazda,CX-5,suv
+2016,Mazda,CX-5,suv
+2017,Mazda,CX-5,suv
+2018,Mazda,CX-5,suv
+2019,Mazda,CX-5,suv
+2020,Mazda,CX-5,suv
+2021,Mazda,CX-5,suv
+2022,Mazda,CX-5,suv
+2023,Mazda,CX-5,suv
+2015,Mazda,Mazda3,car
+2016,Mazda,Mazda3,car
+2017,Mazda,Mazda3,car
+2018,Mazda,Mazda3,car
+2019,Mazda,Mazda3,car
+2020,Mazda,Mazda3,car
+2021,Mazda,Mazda3,car
+2022,Mazda,Mazda3,car
+2023,Mazda,Mazda3,car
+2015,Nissan,Altima,car
+2016,Nissan,Altima,car
+2017,Nissan,Altima,car
+2018,Nissan,Altima,car
+2019,Nissan,Altima,car
+2020,Nissan,Altima,car
+2021,Nissan,Altima,car
+2022,Nissan,Altima,car
+2023,Nissan,Altima,car
+2015,Nissan,Rogue,suv
+2016,Nissan,Rogue,suv
+2017,Nissan,Rogue,suv
+2018,Nissan,Rogue,suv
+2019,Nissan,Rogue,suv
+2020,Nissan,Rogue,suv
+2021,Nissan,Rogue,suv
+2022,Nissan,Rogue,suv
+2023,Nissan,Rogue,suv
+2015,Nissan,Sentra,car
+2016,Nissan,Sentra,car
+2017,Nissan,Sentra,car
+2018,Nissan,Sentra,car
+2019,Nissan,Sentra,car
+2020,Nissan,Sentra,car
+2021,Nissan,Sentra,car
+2022,Nissan,Sentra,car
+2023,Nissan,Sentra,car
+2015,Ram,1500,truck
+2016,Ram,1500,truck
+2017,Ram,1500,truck
+2018,Ram,1500,truck
+2019,Ram,1500,truck
+2020,Ram,1500,truck
+2021,Ram,1500,truck
+2022,Ram,1500,truck
+2023,Ram,1500,truck
+2016,Subaru,Crosstrek,suv
+2017,Subaru,Crosstrek,suv
+2018,Subaru,Crosstrek,suv
+2019,Subaru,Crosstrek,suv
+2020,Subaru,Crosstrek,suv
+2021,Subaru,Crosstrek,suv
+2022,Subaru,Crosstrek,suv
+2023,Subaru,Crosstrek,suv
+2015,Subaru,Forester,suv
+2016,Subaru,Forester,suv
+2017,Subaru,Forester,suv
+2018,Subaru,Forester,suv
+2019,Subaru,Forester,suv
+2020,Subaru,Forester,suv
+2021,Subaru,Forester,suv
+2022,Subaru,Forester,suv
+2023,Subaru,Forester,suv
+2015,Subaru,Outback,suv
+2016,Subaru,Outback,suv
+2017,Subaru,Outback,suv
+2018,Subaru,Outback,suv
+2019,Subaru,Outback,suv
+2020,Subaru,Outback,suv
+2021,Subaru,Outback,suv
+2022,Subaru,Outback,suv
+2023,Subaru,Outback,suv
+2018,Tesla,Model 3,car
+2019,Tesla,Model 3,car
+2020,Tesla,Model 3,car
+2021,Tesla,Model 3,car
+2022,Tesla,Model 3,car
+2023,Tesla,Model 3,car
+2020,Tesla,Model Y,suv
+2021,Tesla,Model Y,suv
+2022,Tesla,Model Y,suv
+2023,Tesla,Model Y,suv
+2015,Toyota,Camry,car
+2016,Toyota,Camry,car
+2017,Toyota,Camry,car
+2018,Toyota,Camry,car
+2019,Toyota,Camry,car
+2020,Toyota,Camry,car
+2021,Toyota,Camry,car
+2022,Toyota,Camry,car
+2023,Toyota,Camry,car
+2015,Toyota,Corolla,car
+2016,Toyota,Corolla,car
+2017,Toyota,Corolla,car
+2018,Toyota,Corolla,car
+2019,Toyota,Corolla,car
+2020,Toyota,Corolla,car
+2021,Toyota,Corolla,car
+2022,Toyota,Corolla,car
+2023,Toyota,Corolla,car
+2015,Toyota,Highlander,suv
+2016,Toyota,Highlander,suv
+2017,Toyota,Highlander,suv
+2018,Toyota,Highlander,suv
+2019,Toyota,Highlander,suv
+2020,Toyota,Highlander,suv
+2021,Toyota,Highlander,suv
+2022,Toyota,Highlander,suv
+2023,Toyota,Highlander,suv
+2015,Toyota,Prius,car
+2016,Toyota,Prius,car
+2017,Toyota,Prius,car
+2018,Toyota,Prius,car
+2019,Toyota,Prius,car
+2020,Toyota,Prius,car
+2021,Toyota,Prius,car
+2022,Toyota,Prius,car
+2023,Toyota,Prius,car
+2015,Toyota,RAV4,suv
+2016,Toyota,RAV4,suv
+2017,Toyota,RAV4,suv
+2018,Toyota,RAV4,suv
+2019,Toyota,RAV4,suv
+2020,Toyota,RAV4,suv
+2021,Toyota,RAV4,suv
+2022,Toyota,RAV4,suv
+2023,Toyota,RAV4,suv
+2015,Toyota,Sienna,van
+2016,Toyota,Sienna,van
+2017,Toyota,Sienna,van
+2018,Toyota,Sienna,van
+2019,Toyota,Sienna,van
+2020,Toyota,Sienna,van
+2021,Toyota,Sienna,van
+2022,Toyota,Sienna,van
+2023,Toyota,Sienna,van
+2015,Toyota,Tacoma,truck
+2016,Toyota,Tacoma,truck
+2017,Toyota,Tacoma,truck
+2018,Toyota,Tacoma,truck
+2019,Toyota,Tacoma,truck
+2020,Toyota,Tacoma,truck
+2021,Toyota,Tacoma,truck
+2022,Toyota,Tacoma,truck
+2023,Toyota,Tacoma,truck
+2015,Toyota,Tundra,truck
+2016,Toyota,Tundra,truck
+2017,Toyota,Tundra,truck
+2018,Toyota,Tundra,truck
+2019,Toyota,Tundra,truck
+2020,Toyota,Tundra,truck
+2021,Toyota,Tundra,truck
+2022,Toyota,Tundra,truck
+2023,Toyota,Tundra,truck
+2015,Volkswagen,Jetta,car
+2016,Volkswagen,Jetta,car
+2017,Volkswagen,Jetta,car
+2018,Volkswagen,Jetta,car
+2019,Volkswagen,Jetta,car
+2020,Volkswagen,Jetta,car
+2021,Volkswagen,Jetta,car
+2022,Volkswagen,Jetta,car
+2023,Volkswagen,Jetta,car

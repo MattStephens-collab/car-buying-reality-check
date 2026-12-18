@@ -1,0 +1,96 @@
+# Rebuilds the car data and publishes the site to GitHub Pages.
+#  - Every Monday (and from the "Run workflow" button): fresh data from NHTSA and the EPA.
+#  - When code is merged to main: rebuilds the pages from last week's database only (minutes, not an hour),
+#    unless there is no published database yet, in which case it does a full build.
+name: Refresh data and deploy site
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"   # Mondays 11:00 UTC = 6 AM US Eastern (7 AM in summer)
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Download fresh data from NHTSA (about 20 minutes)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Two jobs, like GitHub's own Pages template: "build" makes and uploads the site, "deploy"
+  # publishes it. In one job, deploy-pages can ask for the upload before GitHub has registered it.
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # The database isn't kept in git (a weekly binary commit would bloat the repo). Each run
+      # downloads the copy the live site published last time. That keeps the "first seen" date of
+      # every recall, and lets a car's page fall back to last week's data if NHTSA fails for it.
+      - name: Download last week's database from the live site
+        id: lastdb
+        run: |
+          mkdir -p data
+          if curl -fsSL "${{ steps.pages.outputs.base_url }}/data/cars.db.gz" -o data/cars.db.gz \
+             && gunzip -f data/cars.db.gz && head -c 15 data/cars.db | grep -q "SQLite format 3"; then
+            echo "Got previous database ($(du -h data/cars.db | cut -f1))"
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            rm -f data/cars.db data/cars.db.gz
+            echo "No previous database; this run downloads everything"
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build car data
+        env:
+          FULL: ${{ github.event_name == 'schedule' || inputs.full || steps.lastdb.outputs.found != 'true' }}
+        run: |
+          if [ "$FULL" = "true" ]; then python -m carcheck.build; else python -m carcheck.build --from-db; fi
+
+      - name: Build pages, sitemap and database download
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python -m carcheck.pages
+          gzip -9 -c data/cars.db > site/data/cars.db.gz
+          du -sh site site/data/cars.db.gz
+
+      # iPhone Safari can keep old copies of styles.css and app.js after an update. Adding
+      # ?v=<commit> to each link makes every deploy look like a new file. Only the published copy changes.
+      - name: Stamp CSS and JS links with this version
+        run: |
+          V="${GITHUB_SHA::7}"
+          find site -name '*.html' -exec sed -i -E "s/((href|src)=\"[^\"?:]+\.(css|js))\"/\1?v=${V}\"/g" {} +
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
