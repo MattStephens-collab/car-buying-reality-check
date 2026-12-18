@@ -1,0 +1,8 @@
+barrels08,city08,comb08,cylinders,displ,drive,fuelCost08,fuelType,fuelType1,highway08,id,make,model,trany,VClass,year,baseModel,atvType
+11.1,28,30,4,1.5,Front-Wheel Drive,1500,Regular,Regular Gasoline,34,90001,Honda,CR-V FWD,Automatic (AV-S7),Small Sport Utility Vehicle 2WD,2017,CR-V,
+11.4,27,29,4,1.5,All-Wheel Drive,1550,Regular,Regular Gasoline,33,90002,Honda,CR-V AWD,Automatic (AV-S7),Small Sport Utility Vehicle 4WD,2017,CR-V,
+12.0,26,29,4,2.4,All-Wheel Drive,1550,Regular,Regular Gasoline,31,90003,Honda,HR-V AWD,Automatic (AV),Small Sport Utility Vehicle 4WD,2017,HR-V,
+17.0,16,18,8,5.3,4-Wheel Drive,2550,Regular,Regular Gasoline,22,90004,Chevrolet,Silverado K15 4WD,Automatic 6-spd,Standard Pickup Trucks 4WD,2017,Silverado,
+0.0,136,126,,,Rear-Wheel Drive,600,Electricity,Electricity,116,90005,Tesla,Model 3 Long Range,Automatic (A1),Midsize Cars,2018,Model 3,EV
+10.0,30,33,4,1.8,Front-Wheel Drive,1300,Regular,Regular Gasoline,38,90006,Toyota,Corolla,Automatic (AV-S7),Compact Cars,2022,Corolla,
+10.5,28,31,4,2.0,Front-Wheel Drive,1400,Regular,Regular Gasoline,33,90007,Toyota,Corolla Cross,Automatic (AV-S10),Small Sport Utility Vehicle 2WD,2022,Corolla Cross,

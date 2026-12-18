@@ -1,0 +1,41 @@
+    <h1>About the data</h1>
+    <p class="lede">Car-Buying Reality Check puts what three federal data sources say about a used car on one page. It ranks nothing and gives no score:
+      every number is a count or a rating published by NHTSA or the EPA.</p>
+
+    <h2>Where the numbers come from</h2>
+    <ul>
+      <li><b>Recalls</b>: NHTSA's recalls API, by model year, make and model. "Park it" and "park outside" are NHTSA's own flags for recalls where owners
+        are told not to drive the car, or not to park it near buildings, until it's repaired.</li>
+      <li><b>Owner complaints</b>: NHTSA's complaints API. These are reports owners file with NHTSA's Office of Defects Investigation. NHTSA doesn't verify them.</li>
+      <li><b>Crash tests</b>: NHTSA 5-Star Safety Ratings (NCAP), for each tested version of the car.</li>
+      <li><b>Fuel economy</b>: EPA's complete vehicle file from FuelEconomy.gov, including EPA's own yearly fuel-cost estimate.</li>
+      <li><b>VIN lookup</b>: NHTSA's vPIC decoder, called from your browser. The VIN isn't stored or sent anywhere else.</li>
+    </ul>
+    <p>Everything is rebuilt every Monday by a scheduled job. If a source is down, the site keeps the last good data for that car and says so on its page.</p>
+
+    <h2>Matching car names across agencies</h2>
+    <p>The agencies name cars differently. NHTSA files many trucks by cab ("1500 CREW CAB", "F-150 SUPER CREW") and the EPA by drive and body ("CR-V AWD",
+      "Silverado C15 2WD"). Each car page combines every NHTSA name that starts with the model's name and lists them, so you can see what was counted.
+      Look-alikes that are really different vehicles are kept out: the Corolla Cross isn't counted as a Corolla, the electric F-150 Lightning and Mustang Mach-E
+      aren't counted as an F-150 or a Mustang, and Ram's older "1500 Classic" isn't counted as the newer 1500.</p>
+
+    <h2>"First 3 years"</h2>
+    <p>A 2016 car has had ten years to collect complaints and a 2023 car only three, so the raw totals favor newer cars. "First 3 years" counts only
+      complaints filed by the end of the second calendar year after the model year (for a 2019 car, through 2021), which gives every year the same time.
+      It's blank for model years where that window hasn't ended.</p>
+
+    <h2>What these numbers don't tell you</h2>
+    <ul>
+      <li>Complaint counts aren't adjusted for sales. A best-seller like the F-150 collects more complaints than a rare car simply because there are more of them.
+        No public federal source gives sales by model year, so the site doesn't pretend to adjust.</li>
+      <li>A complaint is one owner's report, not a confirmed defect.</li>
+      <li>Recalls are listed for the model year. Whether a specific car has been repaired is only known by its VIN, at
+        <a href="https://www.nhtsa.gov/recalls">nhtsa.gov/recalls</a>.</li>
+      <li>Nothing here covers price, accident history, title problems or the condition of one particular car. Get an inspection.</li>
+    </ul>
+
+    <h2>How it's built</h2>
+    <p>Python downloads and cleans the data, stores it in SQLite, and writes one small JSON file per car. The site is plain HTML, CSS and JavaScript on GitHub Pages.
+      The code, tests and SQL are on <a href="https://github.com/MattStephens-collab/car-buying-reality-check">GitHub</a>, and the full database is published as
+      <a href="../data/cars.db.gz">cars.db.gz</a> for anyone who wants to run their own queries.</p>
+    <p class="note">Not affiliated with NHTSA, the EPA or any automaker.</p>

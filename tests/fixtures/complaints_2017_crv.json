@@ -1,0 +1,116 @@
+{
+ "count": 5,
+ "message": "Results returned successfully",
+ "results": [
+  {
+   "odiNumber": 11782224,
+   "manufacturer": "Honda (American Honda Motor Co.)",
+   "crash": false,
+   "fire": false,
+   "numberOfInjuries": 0,
+   "numberOfDeaths": 0,
+   "dateOfIncident": "12/03/2026",
+   "dateComplaintFiled": "12/03/2026",
+   "vin": "2HKRW2H85HH",
+   "components": "ELECTRICAL SYSTEM,SERVICE BRAKES,BACK OVER PREVENTION",
+   "summary": "Car will come to a complete stop over steel plates and manhole covers",
+   "products": [
+    {
+     "type": "Vehicle",
+     "productYear": "2017",
+     "productMake": "HONDA",
+     "productModel": "CR-V",
+     "manufacturer": "Honda (American Honda Motor Co.)"
+    }
+   ]
+  },
+  {
+   "odiNumber": 11780539,
+   "manufacturer": "Honda (American Honda Motor Co.)",
+   "crash": true,
+   "fire": false,
+   "numberOfInjuries": 0,
+   "numberOfDeaths": 0,
+   "dateOfIncident": "11/26/2026",
+   "dateComplaintFiled": "11/26/2026",
+   "vin": "5J6RW1H56HL",
+   "components": "ELECTRICAL SYSTEM,STRUCTURE,SERVICE BRAKES",
+   "summary": "I am writing to formally report a serious safety incident involving my 2017 Honda CR-V EX. On November 26, 2026, while approaching my garage at a very low speed, my vehicle was almost at a complete stop. My foot was lightly resting on the brake because I was moving so slowly. Without warning, the vehicle suddenly surged forward and accelerated out of control. It continued moving forward and struck the wall of my garage. The vehicle only stopped after the collision. Fortunately, nobody was injured, but the incident caused property damage. I am extremely concerned that this could have resulted in a serious injury or fatality.",
+   "products": [
+    {
+     "type": "Vehicle",
+     "productYear": "2017",
+     "productMake": "HONDA",
+     "productModel": "CR-V",
+     "manufacturer": "Honda (American Honda Motor Co.)"
+    }
+   ]
+  },
+  {
+   "odiNumber": 11779435,
+   "manufacturer": "Honda (American Honda Motor Co.)",
+   "crash": false,
+   "fire": false,
+   "numberOfInjuries": 0,
+   "numberOfDeaths": 0,
+   "dateOfIncident": "10/20/2026",
+   "dateComplaintFiled": "11/20/2026",
+   "vin": "5J6RW2H92HL",
+   "components": "FUEL/PROPULSION SYSTEM",
+   "summary": "Had fuel injectors replaced in a 2017 Honda CRV in December of 2025 at Manchester Honda in Manchester CT.  Less than 10 months later had to have them replaced again and Honda wouldn't cover it.  We were 674 miles over the warranty.  There is information all over the internet on the fuel injectors being a problem.  There should be a recall.",
+   "products": [
+    {
+     "type": "Vehicle",
+     "productYear": "2017",
+     "productMake": "HONDA",
+     "productModel": "CR-V",
+     "manufacturer": "Honda (American Honda Motor Co.)"
+    }
+   ]
+  },
+  {
+   "odiNumber": 11779058,
+   "manufacturer": "Honda (American Honda Motor Co.)",
+   "crash": false,
+   "fire": false,
+   "numberOfInjuries": 0,
+   "numberOfDeaths": 0,
+   "dateOfIncident": "10/29/2026",
+   "dateComplaintFiled": "11/18/2026",
+   "vin": "7FARW1H52HE",
+   "components": "FORWARD COLLISION AVOIDANCE,LANE DEPARTURE",
+   "summary": "On October 29, 2026, while pulling into my condo complex, my 2017 Honda CR-V EX lit up with check-engine and driver-assist warnings, sputtered, and capped at about 25 mph. The vehicle was towed October 30 to Holler Honda, Orlando (RO 53886). The dealer diagnosed a failed multipurpose camera, part 36163-TLB-A07 CAMERA SET MONO. The failure disabled the Collision Mitigation Braking System, Adaptive Cruise Control, and Road Departure Mitigation. Honda's Service Bulletin 26-091 safety update for those systems could not be performed until the failed camera was replaced, at my expense ($1,916.02 for the camera; $3,355.52 total repair, paid November 7, 2026). The SB 26-091 update was then performed under warranty after the camera replacement. I am reporting this because the camera failure disabled the vehicle's forward-collision and lane-departure safety systems, and the manufacturer's own safety update for those systems was blocked by the failed part.",
+   "products": [
+    {
+     "type": "Vehicle",
+     "productYear": "2017",
+     "productMake": "HONDA",
+     "productModel": "CR-V",
+     "manufacturer": "Honda (American Honda Motor Co.)"
+    }
+   ]
+  },
+  {
+   "odiNumber": 11777574,
+   "manufacturer": "Honda (American Honda Motor Co.)",
+   "crash": false,
+   "fire": false,
+   "numberOfInjuries": 0,
+   "numberOfDeaths": 0,
+   "dateOfIncident": "11/12/2026",
+   "dateComplaintFiled": "11/12/2026",
+   "vin": "2hkrw2h84hh",
+   "components": "ENGINE",
+   "summary": "Fuel injectors failed for the second time.",
+   "products": [
+    {
+     "type": "Vehicle",
+     "productYear": "2017",
+     "productMake": "HONDA",
+     "productModel": "CR-V",
+     "manufacturer": "Honda (American Honda Motor Co.)"
+    }
+   ]
+  }
+ ]
+}
