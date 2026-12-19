@@ -13,14 +13,12 @@ import json
 import re
 from pathlib import Path
 
-from .config import ROOT, SITE_URL
+from . import guides
+from .config import DB_PATH, ROOT, SITE_URL
+from .guides import model_slug
 
 SITE = ROOT / "site"
 esc = html.escape
-
-
-def model_slug(make, model):
-    return re.sub(r"[^a-z0-9]+", "-", f"{make} {model}".lower()).strip("-")
 
 
 def fmt(x):
@@ -53,7 +51,7 @@ def page_from_template(template, depth, title, description, canonical, slug="", 
                   f'<meta name="cbrc-base" content="{up}">' + (f'\n  <meta name="cbrc-slug" content="{slug}">' if slug else "")
                   + f'\n  <link rel="canonical" href="{canonical}">'
                   + f'\n  <meta property="og:title" content="{esc(title)}">\n  <meta property="og:description" content="{esc(description)}">')
-    for ref in ("styles.css", "app.js", "analytics.js", "about/", "models/", "data/cars.csv"):
+    for ref in ("styles.css", "app.js", "analytics.js", "about/", "models/", "compare/", "rankings/", "data/cars.csv"):
         t = t.replace(f'"{ref}"', f'"{up}{ref}"')
     t = t.replace('href="./"', f'href="{up}"')
     for anchor in ("#all", "#recent"):
@@ -65,9 +63,16 @@ def page_from_template(template, depth, title, description, canonical, slug="", 
     return t
 
 
-def shell(title, description, body, depth, canonical):
+def shell(title, description, body, depth, canonical, crumbs=None):
     """Simple static page in the site's style (About, model pages)."""
     up = "../" * depth
+    ld = ""
+    if crumbs:
+        items = [{"@type": "ListItem", "position": 1, "name": "Car-Buying Reality Check", "item": f"{SITE_URL}/"}]
+        items += [{"@type": "ListItem", "position": i, "name": name, "item": url} for i, (name, url) in enumerate(crumbs, 2)]
+        ld = ('\n  <script type="application/ld+json">'
+              + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}).replace("</", "<\\/")
+              + "</script>")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -76,6 +81,8 @@ def shell(title, description, body, depth, canonical):
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{canonical}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(description)}">{ld}
   <meta name="theme-color" content="#16181a">
   <meta name="cbrc-analytics" content="">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,7 +95,7 @@ def shell(title, description, body, depth, canonical):
   <header class="mast">
     <a class="brand" href="{up}">Car-Buying <span>Reality Check</span></a>
     <span class="mast-meta"></span>
-    <nav><a href="{up}#all">All cars</a><a href="{up}models/">Models</a><a href="{up}#recent">Recent recalls</a><a href="{up}about/">About the data</a></nav>
+    <nav><a href="{up}#all">All cars</a><a href="{up}models/">Models</a><a href="{up}compare/">Compare</a><a href="{up}rankings/">Rankings</a><a href="{up}about/">About</a></nav>
   </header>
   <main class="page">
 {body}
@@ -100,7 +107,7 @@ def shell(title, description, body, depth, canonical):
 """
 
 
-def model_page(make, model, cars, built):
+def model_page(make, model, cars, built, extras=""):
     cars = sorted(cars, key=lambda c: c["year"])
     rows = "".join(
         f'<tr><td><a href="../../cars/{c["slug"]}/">{c["year"]}</a></td><td class="n">{c["recalls"]}</td>'
@@ -126,8 +133,10 @@ def model_page(make, model, cars, built):
       <th class="n">First 3 yrs</th><th class="n">Crash</th><th class="n">Fire</th><th class="n">Crash test</th><th class="n">Best mpg</th></tr></thead>
       <tbody>{rows}</tbody></table></div>
     <p class="note">"First 3 yrs" counts complaints filed by the end of the second year after the model year. Blank means that window hasn't ended yet.
-      "Park it" counts recalls where NHTSA tells owners not to drive (or to park outside) until the fix is done.</p>"""
-    return shell(title, desc, body, 2, f"{SITE_URL}/models/{model_slug(make, model)}/")
+      "Park it" counts recalls where NHTSA tells owners not to drive (or to park outside) until the fix is done.</p>
+{extras}"""
+    return shell(title, desc, body, 2, f"{SITE_URL}/models/{model_slug(make, model)}/",
+                 crumbs=[("Models", f"{SITE_URL}/models/"), (f"{make} {model}", f"{SITE_URL}/models/{model_slug(make, model)}/")])
 
 
 def models_index(groups, built):
@@ -140,10 +149,10 @@ def models_index(groups, built):
                            for m, cs in models)
         body += f"    <h2>{esc(make)}</h2>\n    <p>{links}</p>\n"
     return shell("All models: recalls, complaints and crash tests by year", "Popular used cars from 2015 to 2023, each model's years side by side.",
-                 body, 1, f"{SITE_URL}/models/")
+                 body, 1, f"{SITE_URL}/models/", crumbs=[("Models", f"{SITE_URL}/models/")])
 
 
-def build_pages(site=SITE):
+def build_pages(site=SITE, db_path=DB_PATH):
     data = json.loads((site / "data" / "index.json").read_text(encoding="utf-8"))
     cars, built = data["cars"], data["built"]
     template = (site / "index.html").read_text(encoding="utf-8")
@@ -162,10 +171,14 @@ def build_pages(site=SITE):
             template, 2, f"{name}: recalls, complaints, crash tests and mpg",
             summary[:300], f"{SITE_URL}/cars/{c['slug']}/", c["slug"], top, "carpage"), encoding="utf-8")
 
+    types = {(c["make"], c["model"]): c.get("type") or "car" for c in cars}
+    guide_urls, areas = guides.build_guides(site, cars, groups, types, built, shell, db_path)
+
     for (make, model), cs in groups.items():
         out = site / "models" / model_slug(make, model)
         out.mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(model_page(make, model, cs, built), encoding="utf-8")
+        extras = guides.model_extras((make, model), groups, types, areas)
+        (out / "index.html").write_text(model_page(make, model, cs, built, extras), encoding="utf-8")
     (site / "models" / "index.html").write_text(models_index(groups, built), encoding="utf-8")
 
     about = (ROOT / "docs" / "about.html").read_text(encoding="utf-8")
@@ -174,12 +187,12 @@ def build_pages(site=SITE):
         "Where the numbers come from, how car names are matched across agencies, and what the numbers don't tell you.",
         about, 1, f"{SITE_URL}/about/"), encoding="utf-8")
 
-    urls = ["", "about/", "models/"] + [f"models/{model_slug(*k)}/" for k in sorted(groups)] + [f"cars/{c['slug']}/" for c in cars]
+    urls = ["", "about/", "models/"] + [f"models/{model_slug(*k)}/" for k in sorted(groups)] + [f"cars/{c['slug']}/" for c in cars] + guide_urls
     (site / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{SITE_URL}/{u}</loc><lastmod>{built}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-    print(f"Pages: {len(cars)} cars, {len(groups)} models, sitemap with {len(urls)} URLs")
+    print(f"Pages: {len(cars)} cars, {len(groups)} models, {len(guide_urls)} compare/ranking/problem pages, sitemap with {len(urls)} URLs")
 
 
 if __name__ == "__main__":

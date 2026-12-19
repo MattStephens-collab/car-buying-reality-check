@@ -190,3 +190,12 @@ table.grid { width: 100%; border-collapse: collapse; font-size: 14px; background
   .mast nav, .lookup, .block, .foot, .tray, .st-actions { display: none; }
   body { background: #fff; }
 }
+
+/* Compare, rankings and problem pages */
+.grid.vs tr.h th { border-bottom: 1px solid var(--hair); text-align: center; }
+.grid.vs tbody th { font-family: var(--mono); font-size: 13px; }
+.grid.vs td:nth-child(2n+1):not(.links) { border-right: 1px solid var(--hair); }
+.grid.vs td.links { font-size: 13px; white-space: nowrap; }
+.grid td.quiet { color: var(--quiet); font-family: inherit; font-size: 12px; }
+.grid.rank { max-width: 620px; }
+.grid.rank td:first-child { color: var(--quiet); width: 36px; }
